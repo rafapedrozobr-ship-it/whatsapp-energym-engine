@@ -4,7 +4,8 @@ const pino = require('pino');
 const QRCode = require('qrcode');
 const path = require('path');
 const fs = require('fs');
-const postgres = require('postgres');
+const postgresPkg = require('postgres');
+const postgres = postgresPkg.default || postgresPkg;
 const { usePostgresAuthState } = require('./postgresAuthState');
 
 const app = express();
